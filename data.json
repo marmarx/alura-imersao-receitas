@@ -1,0 +1,623 @@
+[
+  {
+    "nome": "Frango Xadrez Rápido",
+    "descricao": "Versão expressa do clássico chinês, pronto em 20 minutos usando cubos de frango e vegetais congelados.",
+    "ingredientes": [
+      "Peito de frango",
+      "Molho shoyu",
+      "Amido de milho",
+      "Pimentão verde",
+      "Cebola",
+      "Amendoim"
+    ],
+    "link": "https://www.receitafacil.com.br/frango-xadrez-rapido"
+  },
+  {
+    "nome": "Macarrão Alho e Óleo Turbinado",
+    "descricao": "Receita clássica de macarrão com um toque especial de pimenta calabresa e cheiro verde. Ideal para dias corridos.",
+    "ingredientes": [
+      "Espaguete",
+      "Azeite de oliva",
+      "Alho",
+      "Pimenta calabresa",
+      "Salsinha",
+      "Queijo ralado"
+    ],
+    "link": "https://www.tudogostoso.com.br/macarrao-alho-e-oleo-turbinado"
+  },
+  {
+    "nome": "Omelete de Forno com Queijo e Espinafre",
+    "descricao": "Omelete prática e saudável, feita no forno, perfeita para um café da manhã reforçado ou jantar leve.",
+    "ingredientes": [
+      "Ovos",
+      "Leite",
+      "Espinafre",
+      "Queijo muçarela",
+      "Sal",
+      "Pimenta do reino"
+    ],
+    "link": "https://www.panelinha.com.br/omelete-forno-espinafre"
+  },
+  {
+    "nome": "Mousse de Maracujá de 3 Ingredientes",
+    "descricao": "Sobremesa rápida e refrescante que utiliza apenas leite condensado, creme de leite e suco de maracujá.",
+    "ingredientes": [
+      "Leite condensado",
+      "Creme de leite",
+      "Suco concentrado de maracujá"
+    ],
+    "link": "https://www.receiteria.com.br/mousse-maracuja-rapido"
+  },
+  {
+    "nome": "Pão de Queijo de Frigideira",
+    "descricao": "Versão instantânea do pão de queijo, feita na frigideira, sem a necessidade de forno.",
+    "ingredientes": [
+      "Ovo",
+      "Polvilho doce",
+      "Queijo ralado",
+      "Leite",
+      "Óleo",
+      "Sal"
+    ],
+    "link": "https://www.receitasedicas.com.br/pao-de-queijo-frigideira"
+  },
+  {
+    "nome": "Risoto de Limão Simples",
+    "descricao": "Risoto cremoso e ácido, ideal para acompanhar peixes ou frango grelhado, pronto em menos de 30 minutos.",
+    "ingredientes": [
+      "Arroz arbóreo",
+      "Caldo de legumes",
+      "Manteiga",
+      "Cebola",
+      "Vinho branco",
+      "Raspas de limão siciliano"
+    ],
+    "link": "https://www.panelinha.com.br/risoto-limao-simples"
+  },
+  {
+    "nome": "Burrito Vegetariano de Feijão e Arroz",
+    "descricao": "Recheio nutritivo e saboroso com feijão, arroz e temperos, enrolado em tortilla. Ótimo para marmita.",
+    "ingredientes": [
+      "Tortillas de trigo",
+      "Feijão cozido",
+      "Arroz cozido",
+      "Pimentão",
+      "Milho",
+      "Queijo cheddar"
+    ],
+    "link": "https://www.tudogostoso.com.br/burrito-vegetariano"
+  },
+  {
+    "nome": "Salmão Grelhado com Ervas",
+    "descricao": "Filé de salmão grelhado rapidamente, temperado apenas com azeite, limão e ervas finas.",
+    "ingredientes": [
+      "Filé de salmão",
+      "Azeite de oliva",
+      "Limão",
+      "Alecrim",
+      "Tomilho",
+      "Sal e pimenta"
+    ],
+    "link": "https://www.receiteria.com.br/salmao-grelhado-rapido"
+  },
+  {
+    "nome": "Torta de Liquidificador de Presunto e Queijo",
+    "descricao": "Massa cremosa e fácil, batida no liquidificador, com recheio clássico de presunto e queijo.",
+    "ingredientes": [
+      "Ovos",
+      "Leite",
+      "Farinha de trigo",
+      "Óleo",
+      "Queijo ralado",
+      "Presunto",
+      "Queijo muçarela"
+    ],
+    "link": "https://www.receitafacil.com.br/torta-liquidificador"
+  },
+  {
+    "nome": "Sopa Cremosa de Abóbora (Rápida)",
+    "descricao": "Sopa de abóbora cabotiá cozida e batida, cremosa e reconfortante, perfeita para dias frios.",
+    "ingredientes": [
+      "Abóbora cabotiá",
+      "Caldo de legumes",
+      "Cebola",
+      "Gengibre",
+      "Creme de leite fresco"
+    ],
+    "link": "https://www.panelinha.com.br/sopa-abobora-rapida"
+  },
+  {
+    "nome": "Brownie de Caneca",
+    "descricao": "Sobremesa individual de chocolate intenso, feita no micro-ondas em 2 minutos.",
+    "ingredientes": [
+      "Farinha de trigo",
+      "Açúcar",
+      "Chocolate em pó",
+      "Leite",
+      "Óleo",
+      "Fermento em pó"
+    ],
+    "link": "https://www.receiteria.com.br/brownie-de-caneca-microondas"
+  },
+  {
+    "nome": "Couve-flor Gratinada",
+    "descricao": "Couve-flor cozida coberta com molho branco rápido e queijo, gratinada no forno.",
+    "ingredientes": [
+      "Couve-flor",
+      "Leite",
+      "Manteiga",
+      "Farinha de trigo",
+      "Noz-moscada",
+      "Queijo muçarela"
+    ],
+    "link": "https://www.tudogostoso.com.br/couve-flor-gratinada"
+  },
+  {
+    "nome": "Tapioca com Queijo e Orégano",
+    "descricao": "Lanche leve e rápido, ideal para o café da manhã ou lanche da tarde. Versátil no recheio.",
+    "ingredientes": [
+      "Goma de tapioca",
+      "Queijo muçarela",
+      "Orégano",
+      "Manteiga"
+    ],
+    "link": "https://www.receitafacil.com.br/tapioca-simples"
+  },
+  {
+    "nome": "Bife Acebolado na Frigideira",
+    "descricao": "Bifes de alcatra ou contra-filé selados rapidamente e cobertos com cebolas caramelizadas.",
+    "ingredientes": [
+      "Bife",
+      "Cebola",
+      "Azeite",
+      "Sal",
+      "Pimenta do reino",
+      "Molho shoyu (opcional)"
+    ],
+    "link": "https://www.panelinha.com.br/bife-acebolado"
+  },
+  {
+    "nome": "Patê de Atum Cremoso",
+    "descricao": "Patê rápido para sanduíches e torradas, utilizando atum em conserva e maionese.",
+    "ingredientes": [
+      "Atum sólido em óleo",
+      "Maionese",
+      "Cebola picada",
+      "Cheiro verde",
+      "Pimenta do reino"
+    ],
+    "link": "https://www.tudogostoso.com.br/pate-atum-cremoso"
+  },
+  {
+    "nome": "Wrap de Frango com Requeijão",
+    "descricao": "Opção de almoço ou lanche leve e portátil, recheado com frango desfiado e cremosidade do requeijão.",
+    "ingredientes": [
+      "Tortillas de trigo",
+      "Peito de frango desfiado",
+      "Requeijão",
+      "Alface",
+      "Tomate"
+    ],
+    "link": "https://www.receiteria.com.br/wrap-frango-rapido"
+  },
+  {
+    "nome": "Cuscuz Marroquino com Vegetais",
+    "descricao": "Prato leve e refrescante, o cuscuz marroquino é hidratado com caldo quente e misturado a vegetais picados.",
+    "ingredientes": [
+      "Cuscuz marroquino",
+      "Caldo de legumes",
+      "Pepino",
+      "Tomate cereja",
+      "Hortelã",
+      "Azeite"
+    ],
+    "link": "https://www.panelinha.com.br/cuscuz-marroquino-vegetais"
+  },
+  {
+    "nome": "Carne Moída Refogada com Batata",
+    "descricao": "Refogado clássico de carne moída com cubos de batata, temperado e nutritivo.",
+    "ingredientes": [
+      "Carne moída",
+      "Batata",
+      "Cebola",
+      "Tomate",
+      "Extrato de tomate",
+      "Azeite"
+    ],
+    "link": "https://www.receitafacil.com.br/carne-moida-batata"
+  },
+  {
+    "nome": "Pizza de Pão de Forma",
+    "descricao": "Pizza de emergência feita em minutos usando fatias de pão de forma como base.",
+    "ingredientes": [
+      "Pão de forma",
+      "Molho de tomate",
+      "Queijo muçarela",
+      "Presunto",
+      "Orégano"
+    ],
+    "link": "https://www.tudogostoso.com.br/pizza-pao-de-forma"
+  },
+  {
+    "nome": "Panqueca de Banana com Aveia (Fit)",
+    "descricao": "Panquecas saudáveis e doces, feitas sem farinha de trigo, ideais para o café da manhã.",
+    "ingredientes": [
+      "Banana madura",
+      "Ovo",
+      "Aveia em flocos",
+      "Canela"
+    ],
+    "link": "https://www.receiteria.com.br/panqueca-banana-aveia"
+  },
+  {
+    "nome": "Brigadeiro de Colher Simples",
+    "descricao": "O doce brasileiro favorito, pronto em poucos minutos no fogão, na versão para comer de colher.",
+    "ingredientes": [
+      "Leite condensado",
+      "Chocolate em pó",
+      "Manteiga"
+    ],
+    "link": "https://www.panelinha.com.br/brigadeiro-colher-simples"
+  },
+  {
+    "nome": "Lombo de Porco Grelhado Rápido",
+    "descricao": "Lombo de porco temperado e grelhado na chapa, mantendo a suculência e o sabor.",
+    "ingredientes": [
+      "Lombo de porco (fatias)",
+      "Azeite",
+      "Alho",
+      "Páprica",
+      "Limão"
+    ],
+    "link": "https://www.receitafacil.com.br/lombo-porco-grelhado"
+  },
+  {
+    "nome": "Bruschetta de Tomate e Manjericão",
+    "descricao": "Entrada italiana rápida, pão torrado coberto com tomate fresco, manjericão e azeite.",
+    "ingredientes": [
+      "Pão italiano",
+      "Tomate",
+      "Manjericão fresco",
+      "Azeite de oliva extra virgem",
+      "Alho"
+    ],
+    "link": "https://www.tudogostoso.com.br/bruschetta-rapida"
+  },
+  {
+    "nome": "Tabule de Quinoa",
+    "descricao": "Versão do tabule feita com quinoa, muito nutritiva e ideal para saladas frias.",
+    "ingredientes": [
+      "Quinoa",
+      "Pepino",
+      "Tomate",
+      "Cebola roxa",
+      "Limão",
+      "Azeite",
+      "Hortelã"
+    ],
+    "link": "https://www.receiteria.com.br/tabule-de-quinoa"
+  },
+  {
+    "nome": "Salada de Frango Desfiado com Maionese Light",
+    "descricao": "Salada cremosa e proteica, perfeita para rechear sanduíches ou comer pura.",
+    "ingredientes": [
+      "Peito de frango cozido e desfiado",
+      "Maionese light",
+      "Cenoura ralada",
+      "Milho",
+      "Aipo",
+      "Mostarda"
+    ],
+    "link": "https://www.panelinha.com.br/salada-frango-light"
+  },
+  {
+    "nome": "Creme de Milho Rápido",
+    "descricao": "Um acompanhamento clássico e cremoso, feito em minutos, ideal para servir com arroz e frango.",
+    "ingredientes": [
+      "Milho verde em conserva",
+      "Leite",
+      "Manteiga",
+      "Farinha de trigo",
+      "Creme de leite",
+      "Sal e pimenta"
+    ],
+    "link": "https://www.tudogostoso.com.br/receitas/18844-creme-de-milho-rapido.html"
+  },
+  {
+    "nome": "Pudim de Leite Condensado de Micro-ondas",
+    "descricao": "Sobremesa rápida e prática, pronta em 15 minutos, sem a necessidade de forno convencional.",
+    "ingredientes": [
+      "Leite condensado",
+      "Leite",
+      "Ovos",
+      "Açúcar (para a calda)"
+    ],
+    "link": "https://www.receiteria.com.br/receita/pudim-de-microondas-simples/"
+  },
+  {
+    "nome": "Batata Rústica na Airfryer",
+    "descricao": "Batatas crocantes por fora e macias por dentro, temperadas com páprica e azeite, feitas sem óleo em excesso.",
+    "ingredientes": [
+      "Batatas",
+      "Azeite de oliva",
+      "Alecrim",
+      "Páprica doce",
+      "Sal grosso"
+    ],
+    "link": "https://panelinha.com.br/receita/batata-rustica-na-airfryer"
+  },
+  {
+    "nome": "Frango Cremoso de Panela de Pressão",
+    "descricao": "Receita prática de peito de frango desfiado envolto em um molho cremoso de requeijão e milho.",
+    "ingredientes": [
+      "Peito de frango",
+      "Cebola",
+      "Alho",
+      "Molho de tomate",
+      "Requeijão cremoso",
+      "Milho verde"
+    ],
+    "link": "https://www.receitasnestle.com.br/receita/frango-cremoso-de-panela-de-pressao"
+  },
+  {
+    "nome": "Feijão Tropeiro Rápido",
+    "descricao": "Versão simplificada do tradicional prato mineiro, utilizando feijão cozido e ingredientes prontos.",
+    "ingredientes": [
+      "Feijão carioca cozido",
+      "Farinha de mandioca",
+      "Bacon",
+      "Linguiça calabresa",
+      "Ovos",
+      "Couve"
+    ],
+    "link": "https://anamariabraga.globo.com/receitas/feijao-tropeiro-rapido/"
+  },
+  {
+    "nome": "Omelete de Caneca (Micro-ondas)",
+    "descricao": "Omelete individual preparada em caneca no micro-ondas, perfeita para um café da manhã ou lanche rápido.",
+    "ingredientes": [
+      "Ovos",
+      "Queijo mussarela picado",
+      "Presunto picado",
+      "Leite",
+      "Temperos a gosto"
+    ],
+    "link": "https://www.receiteria.com.br/receita/omelete-de-caneca/"
+  },
+  {
+    "nome": "Vitamina de Banana e Morango com Aveia",
+    "descricao": "Bebida nutritiva e energética, ideal para pré ou pós-treino, preparada em menos de 5 minutos.",
+    "ingredientes": [
+      "Banana congelada",
+      "Morango",
+      "Leite",
+      "Aveia",
+      "Mel"
+    ],
+    "link": "https://www.tudogostoso.com.br/receitas/3472-vitamina-de-banana-e-morango.html"
+  },
+  {
+    "nome": "Salada de Macarrão Fria",
+    "descricao": "Salada refrescante com macarrão parafuso, maionese e vegetais picados, perfeita para o verão.",
+    "ingredientes": [
+      "Macarrão parafuso",
+      "Cenoura cozida",
+      "Ervilha",
+      "Milho",
+      "Presunto em cubos",
+      "Maionese"
+    ],
+    "link": "https://panelinha.com.br/receita/salada-de-macarrao-com-maionese"
+  },
+  {
+    "nome": "Bolo de Cenoura de Liquidificador",
+    "descricao": "Massa fofa de bolo de cenoura, feita rapidamente no liquidificador, coberta com calda de chocolate simples.",
+    "ingredientes": [
+      "Cenouras",
+      "Ovos",
+      "Óleo",
+      "Farinha de trigo",
+      "Açúcar",
+      "Chocolate em pó (para a cobertura)"
+    ],
+    "link": "https://www.receiteria.com.br/receita/bolo-de-cenoura-de-liquidificador-fofo/"
+  },
+  {
+    "nome": "Sanduíche Natural de Atum",
+    "descricao": "Lanche saudável e leve, utilizando pão integral e um patê de atum misturado com maionese light e cheiro-verde.",
+    "ingredientes": [
+      "Pão integral",
+      "Atum em lata",
+      "Maionese light",
+      "Cenoura ralada",
+      "Alface americana"
+    ],
+    "link": "https://www.tudogostoso.com.br/receitas/4785-sanduiche-natural-de-atum.html"
+  },
+  {
+    "nome": "Tostex de Queijo e Tomate Seco",
+    "descricao": "Versão elevada do misto quente, utilizando pão de forma, queijo e tomate seco na sanduicheira elétrica.",
+    "ingredientes": [
+      "Pão de forma",
+      "Queijo mussarela",
+      "Tomate seco",
+      "Manteiga",
+      "Orégano"
+    ],
+    "link": "https://panelinha.com.br/receita/tostex-com-queijo-e-tomate-seco"
+  },
+  {
+    "nome": "Ovo Pochê Perfeito (Água e Vinagre)",
+    "descricao": "Técnica simples para cozinhar ovos sem casca, resultando em gema cremosa, ideal para torradas ou saladas.",
+    "ingredientes": [
+      "Ovos frescos",
+      "Água",
+      "Vinagre de álcool",
+      "Sal"
+    ],
+    "link": "https://www.receitasnestle.com.br/receita/ovo-poche-simples"
+  },
+  {
+    "nome": "Filé de Peixe Assado no Papelote",
+    "descricao": "Peixe cozido no próprio vapor com legumes e ervas, mantendo a umidade e o sabor, fácil de limpar.",
+    "ingredientes": [
+      "Filé de tilápia ou merluza",
+      "Limão siciliano",
+      "Tomate cereja",
+      "Azeite",
+      "Pimenta do reino",
+      "Papel manteiga ou alumínio"
+    ],
+    "link": "https://www.receiteria.com.br/receita/peixe-assado-no-papelote-com-legumes/"
+  },
+  {
+    "nome": "Arroz de Forno Cremoso",
+    "descricao": "Reaproveitamento de sobras de arroz transformado em uma caçarola gratinada e cheia de queijo.",
+    "ingredientes": [
+      "Arroz cozido",
+      "Leite",
+      "Creme de leite",
+      "Queijo mussarela ralado",
+      "Presunto ou bacon",
+      "Ervilha"
+    ],
+    "link": "https://www.tudogostoso.com.br/receitas/1881-arroz-de-forno-cremoso.html"
+  },
+  {
+    "nome": "Sobrecoxa Desossada na Frigideira",
+    "descricao": "Cortes de frango macios e suculentos, temperados e fritos rapidamente para um jantar prático.",
+    "ingredientes": [
+      "Sobrecoxas de frango desossadas",
+      "Limão",
+      "Alho",
+      "Azeite",
+      "Mostarda"
+    ],
+    "link": "https://panelinha.com.br/receita/sobrecoxa-grelhada-na-frigideira"
+  },
+  {
+    "nome": "Overnight Oats (Aveia Adormecida)",
+    "descricao": "Café da manhã preparado na noite anterior, garantindo uma refeição nutritiva e gelada pela manhã.",
+    "ingredientes": [
+      "Flocos de aveia",
+      "Leite (ou bebida vegetal)",
+      "Chia",
+      "Iogurte natural",
+      "Frutas (banana/morango)",
+      "Mel"
+    ],
+    "link": "https://www.receiteria.com.br/receita/overnight-oats-de-frutas/"
+  },
+  {
+    "nome": "Guacamole Simples",
+    "descricao": "Dip mexicano fresco e saboroso, feito com abacate e temperos cítricos, pronto em 10 minutos.",
+    "ingredientes": [
+      "Abacate maduro",
+      "Tomate",
+      "Cebola roxa",
+      "Coentro",
+      "Limão",
+      "Pimenta dedo-de-moça"
+    ],
+    "link": "https://www.tudogostoso.com.br/receitas/3454-guacamole-simples.html"
+  },
+  {
+    "nome": "Farofa de Banana da Terra com Bacon",
+    "descricao": "Acompanhamento agridoce e crocante, ideal para carnes assadas ou grelhadas.",
+    "ingredientes": [
+      "Farinha de mandioca",
+      "Banana da terra",
+      "Bacon em cubos",
+      "Manteiga",
+      "Cebola"
+    ],
+    "link": "https://panelinha.com.br/receita/farofa-de-banana-da-terra"
+  },
+  {
+    "nome": "Sopa de Legumes Cremosa de Liquidificador",
+    "descricao": "Sopa reconfortante feita com legumes cozidos e batidos, super nutritiva e rápida de fazer.",
+    "ingredientes": [
+      "Batata",
+      "Cenoura",
+      "Abobrinha",
+      "Caldo de legumes",
+      "Azeite"
+    ],
+    "link": "https://www.receiteria.com.br/receita/sopa-cremosa-de-legumes-simples/"
+  },
+  {
+    "nome": "Espetinho de Carne na Airfryer",
+    "descricao": "Espetinhos de carne bovina e vegetais, marinados e cozidos rapidamente na fritadeira a ar.",
+    "ingredientes": [
+      "Carne bovina em cubos (alcatra)",
+      "Pimentão",
+      "Cebola",
+      "Azeite",
+      "Molho shoyu"
+    ],
+    "link": "https://www.tudogostoso.com.br/receitas/66598-espetinho-de-carne-na-airfryer.html"
+  },
+  {
+    "nome": "Molho Pesto Caseiro Rápido",
+    "descricao": "Molho italiano aromático e fresco, perfeito para massas ou torradas, feito em minutos no processador.",
+    "ingredientes": [
+      "Manjericão fresco",
+      "Pinhão ou castanha de caju",
+      "Queijo parmesão ralado",
+      "Azeite de oliva extra virgem",
+      "Alho"
+    ],
+    "link": "https://panelinha.com.br/receita/pesto-de-manjericao"
+  },
+  {
+    "nome": "Bolo de Fubá Cremoso de Liquidificador",
+    "descricao": "Receita de bolo de fubá com textura úmida e cremosa, feita em uma única etapa no liquidificador.",
+    "ingredientes": [
+      "Fubá",
+      "Leite",
+      "Ovos",
+      "Açúcar",
+      "Queijo parmesão ralado",
+      "Óleo"
+    ],
+    "link": "https://www.tudogostoso.com.br/receitas/1889-bolo-de-fuba-cremoso-de-liquidificador.html"
+  },
+  {
+    "nome": "Nhoque de Ricota com Molho Vermelho",
+    "descricao": "Nhoque leve e rápido de preparar, que dispensa o cozimento de batatas, usando apenas ricota e farinha.",
+    "ingredientes": [
+      "Ricota",
+      "Farinha de trigo",
+      "Ovo",
+      "Molho de tomate pronto",
+      "Manteiga"
+    ],
+    "link": "https://panelinha.com.br/receita/nhoque-de-ricota-com-molho-simples"
+  },
+  {
+    "nome": "Abobrinha Refogada com Cenoura",
+    "descricao": "Vegetais saudáveis e saborosos, refogados com azeite e alho, prontos como acompanhamento em 15 minutos.",
+    "ingredientes": [
+      "Abobrinha",
+      "Cenoura",
+      "Azeite",
+      "Alho picado",
+      "Cheiro-verde",
+      "Sal"
+    ],
+    "link": "https://www.receiteria.com.br/receita/abobrinha-refogada-simples/"
+  },
+  {
+    "nome": "Pavê de Biscoito Maizena e Creme",
+    "descricao": "Sobremesa gelada de montagem rápida, intercalando biscoitos Maizena e creme simples de leite condensado.",
+    "ingredientes": [
+      "Biscoito Maizena",
+      "Leite condensado",
+      "Creme de leite",
+      "Amido de milho",
+      "Leite",
+      "Chocolate em pó"
+    ],
+    "link": "https://www.tudogostoso.com.br/receitas/22745-pave-de-maizena-simples.html"
+  }
+]
