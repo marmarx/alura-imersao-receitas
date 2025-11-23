@@ -1,0 +1,1 @@
+window.location.replace(window.parent.location.href)
